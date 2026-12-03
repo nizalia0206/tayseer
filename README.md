@@ -117,3 +117,6 @@ Safeer is the falcon assistant from the Tayseer passport prototype, renamed and 
 - `GET /api/timeline` (same visibility as records): newest first, each entry has category (academic / extracurricular), issuer, verification (approved issuer, revoked, replaced, issuer suspended / not approved / unlisted), version history, and connections: results and activities link to the enrollment that was current on their date; the enrollment lists them as related records. A verified badge means the issuer is approved on EduPass, not that every detail is true.
 - Timeline screen (`client/src/timeline.tsx`): year groups, category chips with counts, year / issuer / search filters, sort order, "show replaced versions", expandable details (aria-expanded), jump links between connected and earlier versions, empty states (no records, empty category, no filter match, role not allowed). Arabic + RTL (logical spacing) and a mobile layout (stacked filters, 44px targets). Old demo buttons moved under "Demo actions".
 - Tests: 14 backend, 21 client. Not yet checked on a real phone or with a screen reader.
+
+## 🖥️ Presentation
+[![PPT](https://img.shields.io/badge/Presentation-PPTX-blue)](https://canva.link/rigt5d7wl62qhbm)
